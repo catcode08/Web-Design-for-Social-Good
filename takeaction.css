@@ -1,0 +1,303 @@
+* { /* Reset the space of the webpage */
+   margin: 0px;
+   padding: 0px;
+}
+
+
+body {
+ background-color: #887bb0; 
+  
+}
+
+/* TAKE ACTION PAGE TEXT STYLE */
+
+.take-action {
+  font-family: "Candal", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  
+}
+
+#action-title {
+  color: #5cc2bb;
+  font-size: 4em;
+  padding-top: 1.5em;
+}
+
+#action-information {
+  color: #ffbd59;
+  font-size: 1.6em;
+  padding-top: 2.3em;
+  font-weight: 200;
+}
+  
+#bystandered-quote {
+  color: #de478e;
+  font-size: 2.3em;
+  padding-top: 3.5em;
+}
+
+#support {
+  color: #ffbd59;
+  padding-top: 2em;
+  font-size: 1.5em;
+  
+}
+
+#bystandered-sourced {
+  color: #ffbd59;
+  font-size: 1.5em;
+  padding-top: 3em;
+}
+
+
+/* UNORDERED LIST SYYLING */
+.content-list li {
+  list-style: disc; 
+  color: #ffbd59;
+  padding-top: 2em;
+  font-size: 1.5em;
+  
+}
+
+.content-list  {
+  display: table;
+  margin: 0 auto;
+  text-align: left;
+  
+}
+
+.can-do li {
+  list-style: disc; 
+  color: #ffbd59;
+  padding-top: 1em;
+  font-size: 1.6em;
+  font-weight: 200;
+  
+}
+
+.can-do {
+  display: table;
+  margin: 0 auto;
+  text-align: left;
+  padding-top: 2.5em;
+  
+}
+
+.stop {
+  color: #ffbd59;
+}
+
+
+
+
+ /* BULLYING SCRIPT STYLE */
+
+.scriptQues {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #5cc3bb;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin-top: 7em;
+  
+}
+
+.scriptitem {
+  color: #ffffff;
+  font-size: 1.3em;
+  font-weight: 200;
+   
+}
+
+#scriptReturned {
+  margin-left: 15%;
+  margin-right: 15%;
+}
+   
+
+input[type=text] {
+   border: 2px solid #de478e;
+   padding: 5px;
+   border-radius: 4px;
+   margin-bottom: 16px;
+   width: 50%;
+   margin-top: 10px;
+}
+
+
+
+
+#protectothers {
+  color: #de478e;
+  padding-top: 3em;
+  font-size: 1.8em;
+}
+
+#learn-more {
+  color: #5cc2bb;
+  font-size: 4em;
+  padding-top: 2em;
+}
+
+#bullying-definition {
+  color: #ffbd59;
+  padding-top: 2.5em;
+  padding-bottom: 1.5em;
+  font-size: 1.5em;
+  font-weight: 200;
+}
+
+#definition-source {
+  text-align: center;
+  padding-bottom: 5em;
+  padding-top: 1.5em;
+  font-size: 1.3em;
+}
+
+
+/* STYLE BUTTONS */
+#scriptBtn {
+  background-color: #887bb0;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+
+
+/* STYLE NAV BAR */
+.navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #de478e;
+  display: flex;
+}
+
+.navbar li a {
+  display: block;
+  color: #f0e4d4;
+  padding: 20px 20px;
+  text-decoration: none;
+  font-size: 20px;
+  font-family: "Candal", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar li a:hover {
+  background-color: #ffffff;
+}
+
+
+
+
+@media only screen and (max-width: 992px) {
+
+  #action-information {
+  font-size: 1.4em;
+ 
+}
+  #bystandered-quote {
+  font-size: 1.9em;
+  }
+
+  #support {
+  font-size: 1.2em;
+  
+}
+
+  #protectothers {
+  font-size: 1.4em;
+}
+
+  #bullying-definition {
+  font-size: 1.1em;
+}
+
+  .content-list{
+  max-width: 992px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  }
+
+  .content-list li {
+  font-size: 1.1em;
+  
+}
+
+}
+
+
+
+@media only screen and (max-width: 769px) {
+
+  #action-title {
+  font-size: 3.5em;
+}
+
+  #action-information {
+  font-size: 1.1em;
+ 
+}
+  #bystandered-quote {
+  font-size: 1.5em;
+  }
+
+  #support {
+  font-size: 0.9em;
+  
+}
+
+  #bystandered-sourced {
+  font-size: 1.2em;
+}
+
+  #protectothers {
+  font-size: 1.1em;
+}
+
+  #learn-more {
+  color: #5cc2bb;
+  font-size: 3.5em;
+  padding-top: 2em;
+}
+
+  #bullying-definition {
+  font-size: 0.9em;
+}
+
+  .content-list{
+  max-width: 992px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  }
+
+  .content-list li {
+  font-size: 0.9em;
+  
+}
+
+  .can-do li {
+  list-style: disc; 
+  color: #ffbd59;
+  padding-top: 1em;
+  font-size: 1.3em;
+  font-weight: 200;
+  
+}
+
+  
+}
