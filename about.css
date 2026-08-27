@@ -1,0 +1,106 @@
+* { /* Reset the space of the webpage */
+   margin: 0px;
+   padding: 0px;
+}
+
+
+body {
+ background-color: #887bb0; 
+  
+}
+
+/* ABOUT PAGE TEXT STYLE */
+
+.about-page {
+  text-align: center;
+  font-family: "Candal", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #5cc2bb;
+
+}
+
+#about-me {
+  font-size: 4em;
+  padding-top: 1.5em;
+  
+}
+
+#motivation {
+  font-size: 1.5em;
+  padding-top: 1.5em;
+  font-weight: 200;
+}
+
+#greetings {
+  font-size: 3.5em;
+  padding-top: 1.2em;
+  font-weight: 200;
+}
+
+#introduction {
+  font-size: 1.5em;
+  padding-top: 1.5em;
+  font-weight: 200;
+  padding-bottom: 5em;
+}
+
+
+
+
+/* STYLE NAV BAR */
+.navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #de478e;
+  display: flex;
+}
+
+.navbar li a {
+  display: block;
+  color: #f0e4d4;
+  padding: 20px 20px;
+  text-decoration: none;
+  font-size: 20px;
+  font-family: "Candal", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar li a:hover {
+  background-color: #ffffff;
+}
+
+
+@media only screen and (max-width: 992px) {
+ 
+  #introduction {
+  font-size: 1.2em;
+  
+ }
+}
+
+@media only screen and (max-width: 769px) {
+
+   #greetings {
+  font-size: 3em;
+  
+}
+  
+  #introduction {
+  font-size: 0.9em;
+  
+ }
+
+  #about-me {
+  font-size: 3.5em;
+  
+  
+}
+  #motivation {
+  font-size: 1.2em;
+  
+}
+  
+}
